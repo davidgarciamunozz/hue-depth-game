@@ -107,6 +107,25 @@ body {
   font-weight: 600;
 }
 
+.target-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.palette-tag {
+  align-self: flex-start;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(96, 210, 255, 0.12);
+  border: 1px solid rgba(96, 210, 255, 0.3);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .primary {
   background: linear-gradient(135deg, var(--accent), var(--accent-strong));
   border: none;
@@ -268,5 +287,18 @@ body {
 
   .depth-card {
     min-height: 170px;
+  }
+
+  .target-panel {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .target-info {
+    width: 100%;
+  }
+
+  .palette-tag {
+    font-size: 0.78rem;
   }
 }
